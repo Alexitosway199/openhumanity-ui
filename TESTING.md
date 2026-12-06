@@ -15,11 +15,13 @@ E2E covers axe (light/dark, EN/ES, all pages), navigation, keyboard, forms, them
 
 Security scans run locally: gitleaks (only false positives inside the git-ignored `.next` cache), trivy (0 findings), `pnpm audit --prod` (no known vulnerabilities).
 
-## Lighthouse (home `/en/`, local static server, Chrome DevTools audit, 2026-12-06)
+## Lighthouse (English home, local Pages build, 2026-12-07)
 
 | Device | Accessibility | Best Practices | SEO |
 | --- | --- | --- | --- |
-| Desktop | 100 | 100 | 90 |
-| Mobile | 100 | 100 | 90 |
+| Desktop | 100 | 100 | 100 |
+| Mobile | 100 | 100 | 100 |
 
-SEO 90: the only failed audit was `hreflang` (relative URLs). Absolute alternates were added afterwards; Lighthouse has **not** been re-run since, so the score is unconfirmed. **Performance was not measured** (not covered by this audit mode), so no performance claim is made. Scores are for one page on one machine and are not a guarantee.
+Built with `NEXT_PUBLIC_BASE_PATH=/openhumanity-ui pnpm build` and served the export at `/openhumanity-ui/`. Lighthouse 13.7.0 passed the `hreflang` audit on `/openhumanity-ui/en/` with both the mobile default and the desktop preset. Both localized home pages link to the absolute English and Spanish alternates under `https://alexitosway199.github.io/openhumanity-ui/`.
+
+The previous home-page audit on December 6 scored 90 for SEO with relative alternate URLs. Both runs measured accessibility, best practices and SEO only.
