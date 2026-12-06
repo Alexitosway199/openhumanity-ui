@@ -6,6 +6,8 @@
 
 ![Home, light theme](docs/screenshots/home-light-desktop.png)
 
+**Live demo:** https://alexitosway199.github.io/openhumanity-ui/en/
+
 **Independent community project.** It is not affiliated with, endorsed by or an official project of any organization (including the Red Cross or any humanitarian body). All demo organizations, people and data are fictional or synthetic.
 
 ## What is real today
@@ -39,8 +41,8 @@ node packages/cli/bin/openhumanity.mjs doctor --cwd ../my-app
 
 ## Verified results (2026-12-06, this machine: Windows 11, Node, headless)
 
-- Chromium: 85/85 e2e passed. WebKit: 82 passed, 2 skipped (Tab order in WebKit excludes links/buttons by default), 1 console test passed after filtering aborted prefetches (see `tests/e2e/responsive.spec.ts`).
-- Firefox: **not verified**. The Playwright Firefox build failed to launch on this machine (`spawn UNKNOWN`). CI is expected to cover it.
+- GitHub Actions CI (Linux, commit e4ed0c0): typecheck, lint, unit, CLI, build and Playwright on Chromium, Firefox and WebKit: 253 passed, 2 skipped (WebKit Tab-order tests, by design); secret scan and `pnpm audit` passed.
+- Local run on Windows: Chromium 85/85; Firefox could not launch locally (`spawn UNKNOWN`) but passed in CI.
 - Lighthouse (home, local): Accessibility 100, Best Practices 100, SEO 90, on desktop and mobile; performance not measured. Details in [TESTING.md](TESTING.md).
 
 ## Screenshots

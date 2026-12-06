@@ -6,6 +6,8 @@
 
 ![Inicio, tema claro](docs/screenshots/home-light-desktop.png)
 
+**Demo en vivo:** https://alexitosway199.github.io/openhumanity-ui/es/
+
 **Proyecto comunitario independiente.** No está afiliado, respaldado ni es un proyecto oficial de ninguna organización (incluida la Cruz Roja u otro organismo humanitario). Todas las organizaciones, personas y datos de demostración son ficticios o sintéticos.
 
 ## Lo que existe hoy
@@ -39,8 +41,8 @@ node packages/cli/bin/openhumanity.mjs doctor --cwd ../mi-app
 
 ## Resultados verificados (2026-12-06, este equipo: Windows 11, sin interfaz)
 
-- Chromium: 85/85 e2e aprobadas. WebKit: 82 aprobadas, 2 omitidas (el orden de Tab en WebKit excluye enlaces y botones por defecto).
-- Firefox: **no verificado**. El Firefox de Playwright no arrancó en este equipo (`spawn UNKNOWN`). Se espera cubrirlo en CI.
+- CI de GitHub Actions (Linux, commit e4ed0c0): tipos, lint, unitarias, CLI, build y Playwright en Chromium, Firefox y WebKit: 253 aprobadas, 2 omitidas (orden de Tab en WebKit, por diseño); escaneo de secretos y `pnpm audit` aprobados.
+- Ejecución local en Windows: Chromium 85/85; Firefox no arrancó localmente (`spawn UNKNOWN`) pero pasó en CI.
 - Lighthouse (inicio, local): Accesibilidad 100, Buenas prácticas 100, SEO 90, en escritorio y móvil; rendimiento no medido. Detalles en [TESTING.md](TESTING.md).
 
 ## Documentación

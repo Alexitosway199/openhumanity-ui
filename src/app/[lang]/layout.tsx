@@ -15,7 +15,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     title: { default: "OpenHumanity UI", template: "%s · OpenHumanity UI" },
     description: dictionaries[l].home.lead,
     icons: { icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M26.2 9.5A12 12 0 1 0 28 16' fill='none' stroke='%230b5d4b' stroke-width='3.4' stroke-linecap='round'/%3E%3Ccircle cx='26.6' cy='10.4' r='3' fill='%23e8b02e'/%3E%3C/svg%3E" },
-    alternates: { languages: { en: "/en/", es: "/es/" } },
+    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_ORIGIN || "https://alexitosway199.github.io"),
+    alternates: { languages: { en: withBase("/en/"), es: withBase("/es/") } },
   };
 }
 

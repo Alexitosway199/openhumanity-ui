@@ -71,7 +71,7 @@ const es: Dict = {
 };
 export const dictionaries: Record<Locale, Dict> = { en, es };
 export const t = (l: Locale) => dictionaries[l];
-export const REPO_URL = process.env.NEXT_PUBLIC_REPO_URL || "https://github.com/";
+export const REPO_URL = process.env.NEXT_PUBLIC_REPO_URL || "https://github.com/Alexitosway199/openhumanity-ui";
 export const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 /** Prefix plain <a href> links with the deploy sub-path (next/link does this automatically). */
 export const withBase = (p: string) => (p.startsWith("/") ? BASE + p : p);
