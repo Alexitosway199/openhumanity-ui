@@ -28,6 +28,7 @@
 }
 
 html { background: var(--oh-bg); color: var(--oh-ink); scroll-behavior: smooth; }
+@layer base { button, input, select, textarea { color: inherit; font: inherit; } }
 body { font-family: var(--font-sans); line-height: 1.6; -webkit-font-smoothing: antialiased; }
 :focus-visible { outline: 3px solid var(--oh-primary); outline-offset: 2px; }
 ::selection { background: var(--oh-accent); color: var(--oh-accent-ink); }
