@@ -1,0 +1,1063 @@
+{
+  "version": "0.1.0",
+  "shared": [
+    "lib/cn.ts"
+  ],
+  "components": [
+    {
+      "name": "button",
+      "category": "forms",
+      "files": [
+        "components/ui/button.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Button",
+        "es": "Botón"
+      },
+      "description": {
+        "en": "Primary, secondary, ghost and danger button with loading state and press feedback.",
+        "es": "Botón primario, secundario, fantasma y de peligro, con estado de carga y respuesta al pulsar."
+      },
+      "a11y": {
+        "en": "Native <button>; loading sets aria-busy and disables; 44px min target.",
+        "es": "<button> nativo; la carga usa aria-busy y deshabilita; objetivo mínimo de 44 px."
+      }
+    },
+    {
+      "name": "form-field",
+      "category": "forms",
+      "files": [
+        "components/ui/form-field.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Form field",
+        "es": "Campo de formulario"
+      },
+      "description": {
+        "en": "Wires label, hint and error to any control.",
+        "es": "Conecta etiqueta, ayuda y error con cualquier control."
+      },
+      "a11y": {
+        "en": "Label via htmlFor, aria-describedby for hint/error, error announced with role=alert.",
+        "es": "Etiqueta con htmlFor, aria-describedby para ayuda y error, error anunciado con role=alert."
+      }
+    },
+    {
+      "name": "input",
+      "category": "forms",
+      "files": [
+        "components/ui/input.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Text input",
+        "es": "Campo de texto"
+      },
+      "description": {
+        "en": "Styled text input with invalid state.",
+        "es": "Campo de texto con estado inválido."
+      },
+      "a11y": {
+        "en": "Pass aria-invalid and use FormField for the label.",
+        "es": "Usa aria-invalid y FormField para la etiqueta."
+      }
+    },
+    {
+      "name": "password-input",
+      "category": "forms",
+      "files": [
+        "components/ui/password-input.tsx"
+      ],
+      "requires": [
+        "input"
+      ],
+      "title": {
+        "en": "Password input",
+        "es": "Campo de contraseña"
+      },
+      "description": {
+        "en": "Password field with show/hide toggle.",
+        "es": "Contraseña con botón mostrar/ocultar."
+      },
+      "a11y": {
+        "en": "Toggle is a real button with aria-pressed; autocomplete preserved.",
+        "es": "El botón es real con aria-pressed; se conserva autocomplete."
+      }
+    },
+    {
+      "name": "search-field",
+      "category": "forms",
+      "files": [
+        "components/ui/search-field.tsx"
+      ],
+      "requires": [
+        "input"
+      ],
+      "title": {
+        "en": "Search field",
+        "es": "Campo de búsqueda"
+      },
+      "description": {
+        "en": "Search input with icon and clear button.",
+        "es": "Búsqueda con icono y botón para limpiar."
+      },
+      "a11y": {
+        "en": "role=search, visually hidden label, clear button has a name.",
+        "es": "role=search, etiqueta oculta visualmente, botón de limpiar con nombre."
+      }
+    },
+    {
+      "name": "select",
+      "category": "forms",
+      "files": [
+        "components/ui/select.tsx"
+      ],
+      "requires": [
+        "input"
+      ],
+      "title": {
+        "en": "Select",
+        "es": "Selector"
+      },
+      "description": {
+        "en": "Native select with consistent styling.",
+        "es": "Selector nativo con estilo coherente."
+      },
+      "a11y": {
+        "en": "Native element: best keyboard and mobile support.",
+        "es": "Elemento nativo: mejor soporte de teclado y móvil."
+      }
+    },
+    {
+      "name": "multi-select",
+      "category": "forms",
+      "files": [
+        "components/ui/multi-select.tsx"
+      ],
+      "requires": [
+        "select"
+      ],
+      "title": {
+        "en": "Multi-select",
+        "es": "Selección múltiple"
+      },
+      "description": {
+        "en": "Chip-style multi-select built on checkboxes.",
+        "es": "Selección múltiple en chips construida con casillas."
+      },
+      "a11y": {
+        "en": "Fieldset/legend, each chip is a checkbox, count in a live region.",
+        "es": "fieldset/legend, cada chip es una casilla, el conteo está en una región viva."
+      }
+    },
+    {
+      "name": "date-picker",
+      "category": "forms",
+      "files": [
+        "components/ui/date-picker.tsx"
+      ],
+      "requires": [
+        "input"
+      ],
+      "title": {
+        "en": "Date picker",
+        "es": "Selector de fecha"
+      },
+      "description": {
+        "en": "Native date control, styled.",
+        "es": "Control de fecha nativo con estilo."
+      },
+      "a11y": {
+        "en": "Platform picker and keyboard entry; label required.",
+        "es": "Selector de plataforma y entrada por teclado; requiere etiqueta."
+      }
+    },
+    {
+      "name": "file-upload",
+      "category": "forms",
+      "files": [
+        "components/ui/file-upload.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "File upload",
+        "es": "Carga de archivos"
+      },
+      "description": {
+        "en": "Drop zone backed by a real file input with size validation.",
+        "es": "Zona de arrastre con input real y validación de tamaño."
+      },
+      "a11y": {
+        "en": "Real input stays keyboard-operable; errors use role=alert.",
+        "es": "El input real sigue operable con teclado; los errores usan role=alert."
+      }
+    },
+    {
+      "name": "checkbox",
+      "category": "forms",
+      "files": [
+        "components/ui/checkbox.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Checkbox",
+        "es": "Casilla"
+      },
+      "description": {
+        "en": "Checkbox with 44px hit area.",
+        "es": "Casilla con área de 44 px."
+      },
+      "a11y": {
+        "en": "Native input inside label.",
+        "es": "Input nativo dentro de la etiqueta."
+      }
+    },
+    {
+      "name": "radio-group",
+      "category": "forms",
+      "files": [
+        "components/ui/radio-group.tsx"
+      ],
+      "requires": [
+        "select"
+      ],
+      "title": {
+        "en": "Radio group",
+        "es": "Grupo de opciones"
+      },
+      "description": {
+        "en": "Radio group in a fieldset.",
+        "es": "Opciones excluyentes en un fieldset."
+      },
+      "a11y": {
+        "en": "fieldset/legend and native radios (arrow keys work).",
+        "es": "fieldset/legend y radios nativos (funcionan las flechas)."
+      }
+    },
+    {
+      "name": "switch",
+      "category": "forms",
+      "files": [
+        "components/ui/switch.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Switch",
+        "es": "Interruptor"
+      },
+      "description": {
+        "en": "On/off switch with animated thumb.",
+        "es": "Interruptor con animación."
+      },
+      "a11y": {
+        "en": "role=switch + aria-checked; Space/Enter toggle.",
+        "es": "role=switch + aria-checked; Espacio/Enter lo activan."
+      }
+    },
+    {
+      "name": "navbar",
+      "category": "navigation",
+      "files": [
+        "components/ui/navbar.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Navigation bar",
+        "es": "Barra de navegación"
+      },
+      "description": {
+        "en": "Responsive bar with disclosure menu on small screens.",
+        "es": "Barra adaptable con menú desplegable en pantallas pequeñas."
+      },
+      "a11y": {
+        "en": "nav landmarks, aria-current, aria-expanded on the toggle.",
+        "es": "Landmarks nav, aria-current y aria-expanded en el botón."
+      }
+    },
+    {
+      "name": "sidebar",
+      "category": "navigation",
+      "files": [
+        "components/ui/sidebar.tsx"
+      ],
+      "requires": [
+        "navbar"
+      ],
+      "title": {
+        "en": "Sidebar",
+        "es": "Barra lateral"
+      },
+      "description": {
+        "en": "Vertical navigation for dashboards.",
+        "es": "Navegación vertical para paneles."
+      },
+      "a11y": {
+        "en": "nav with accessible name; aria-current marks the page.",
+        "es": "nav con nombre accesible; aria-current marca la página."
+      }
+    },
+    {
+      "name": "breadcrumbs",
+      "category": "navigation",
+      "files": [
+        "components/ui/breadcrumbs.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Breadcrumbs",
+        "es": "Migas de pan"
+      },
+      "description": {
+        "en": "Hierarchical trail.",
+        "es": "Ruta jerárquica."
+      },
+      "a11y": {
+        "en": "nav + ordered list; last item aria-current=page.",
+        "es": "nav + lista ordenada; último elemento aria-current=page."
+      }
+    },
+    {
+      "name": "tabs",
+      "category": "navigation",
+      "files": [
+        "components/ui/tabs.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Tabs",
+        "es": "Pestañas"
+      },
+      "description": {
+        "en": "Tabs with roving tabindex and arrow keys.",
+        "es": "Pestañas con tabindex dinámico y flechas."
+      },
+      "a11y": {
+        "en": "WAI-ARIA tabs pattern: Arrow/Home/End, tabpanel labelled.",
+        "es": "Patrón WAI-ARIA: flechas/Inicio/Fin, panel etiquetado."
+      }
+    },
+    {
+      "name": "pagination",
+      "category": "navigation",
+      "files": [
+        "components/ui/pagination.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Pagination",
+        "es": "Paginación"
+      },
+      "description": {
+        "en": "Page numbers with ellipsis.",
+        "es": "Números de página con puntos suspensivos."
+      },
+      "a11y": {
+        "en": "nav landmark, aria-current=page, disabled edges.",
+        "es": "Landmark nav, aria-current=page, extremos deshabilitados."
+      }
+    },
+    {
+      "name": "dialog",
+      "category": "interactive",
+      "files": [
+        "components/ui/dialog.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Modal dialog",
+        "es": "Ventana modal"
+      },
+      "description": {
+        "en": "Modal on native <dialog>.",
+        "es": "Modal sobre <dialog> nativo."
+      },
+      "a11y": {
+        "en": "Focus trap, Escape and inert background from the platform.",
+        "es": "Trampa de foco, Escape y fondo inerte proporcionados por el navegador."
+      }
+    },
+    {
+      "name": "confirm-dialog",
+      "category": "feedback",
+      "files": [
+        "components/ui/confirm-dialog.tsx"
+      ],
+      "requires": [
+        "dialog",
+        "button"
+      ],
+      "title": {
+        "en": "Confirmation dialog",
+        "es": "Diálogo de confirmación"
+      },
+      "description": {
+        "en": "Confirm/cancel dialog for destructive actions.",
+        "es": "Diálogo de confirmar/cancelar para acciones destructivas."
+      },
+      "a11y": {
+        "en": "Same as Dialog; destructive action is explicit in text.",
+        "es": "Igual que Dialog; la acción destructiva se indica en el texto."
+      }
+    },
+    {
+      "name": "command-menu",
+      "category": "navigation",
+      "files": [
+        "components/ui/command-menu.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Command menu",
+        "es": "Menú de comandos"
+      },
+      "description": {
+        "en": "Ctrl/Cmd+K palette.",
+        "es": "Paleta con Ctrl/Cmd+K."
+      },
+      "a11y": {
+        "en": "Combobox + listbox, aria-activedescendant, Escape closes.",
+        "es": "Combobox + listbox, aria-activedescendant, Escape cierra."
+      }
+    },
+    {
+      "name": "mobile-nav",
+      "category": "navigation",
+      "files": [
+        "components/ui/mobile-nav.tsx"
+      ],
+      "requires": [
+        "navbar"
+      ],
+      "title": {
+        "en": "Mobile navigation",
+        "es": "Navegación móvil"
+      },
+      "description": {
+        "en": "Slide-in drawer.",
+        "es": "Panel lateral deslizante."
+      },
+      "a11y": {
+        "en": "Native dialog; closes on Escape/backdrop/link.",
+        "es": "Dialog nativo; cierra con Escape, fondo o enlace."
+      }
+    },
+    {
+      "name": "data-table",
+      "category": "data",
+      "files": [
+        "components/ui/data-table.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Data table",
+        "es": "Tabla de datos"
+      },
+      "description": {
+        "en": "Sortable, searchable, paginated table.",
+        "es": "Tabla ordenable, filtrable y paginada."
+      },
+      "a11y": {
+        "en": "caption, th scope, aria-sort, scrollable region is focusable.",
+        "es": "caption, th scope, aria-sort, región desplazable enfocable."
+      }
+    },
+    {
+      "name": "stat-card",
+      "category": "data",
+      "files": [
+        "components/ui/stat-card.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Stat card",
+        "es": "Indicador"
+      },
+      "description": {
+        "en": "KPI with trend text.",
+        "es": "Indicador clave con tendencia en texto."
+      },
+      "a11y": {
+        "en": "Trend is text + symbol, not colour alone.",
+        "es": "La tendencia es texto + símbolo, no solo color."
+      }
+    },
+    {
+      "name": "bar-chart",
+      "category": "data",
+      "files": [
+        "components/ui/bar-chart.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Bar chart",
+        "es": "Gráfico de barras"
+      },
+      "description": {
+        "en": "SVG chart without dependencies.",
+        "es": "Gráfico SVG sin dependencias."
+      },
+      "a11y": {
+        "en": "role=img with a full text summary in aria-label.",
+        "es": "role=img con resumen completo en aria-label."
+      }
+    },
+    {
+      "name": "progress",
+      "category": "data",
+      "files": [
+        "components/ui/progress.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Progress",
+        "es": "Progreso"
+      },
+      "description": {
+        "en": "Progress bar.",
+        "es": "Barra de progreso."
+      },
+      "a11y": {
+        "en": "role=progressbar with value, min and max.",
+        "es": "role=progressbar con valor, mínimo y máximo."
+      }
+    },
+    {
+      "name": "timeline",
+      "category": "data",
+      "files": [
+        "components/ui/timeline.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Activity timeline",
+        "es": "Línea de tiempo"
+      },
+      "description": {
+        "en": "Ordered activity list.",
+        "es": "Lista ordenada de actividad."
+      },
+      "a11y": {
+        "en": "Ordered list + <time>.",
+        "es": "Lista ordenada + <time>."
+      }
+    },
+    {
+      "name": "filter-bar",
+      "category": "data",
+      "files": [
+        "components/ui/filter-bar.tsx"
+      ],
+      "requires": [
+        "button"
+      ],
+      "title": {
+        "en": "Filter bar",
+        "es": "Barra de filtros"
+      },
+      "description": {
+        "en": "Groups filters with reset and live count.",
+        "es": "Agrupa filtros con restablecer y conteo vivo."
+      },
+      "a11y": {
+        "en": "role=search form; result count in a polite live region.",
+        "es": "Formulario role=search; conteo en región viva."
+      }
+    },
+    {
+      "name": "dashboard-widget",
+      "category": "data",
+      "files": [
+        "components/ui/dashboard-widget.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Dashboard widget",
+        "es": "Widget de panel"
+      },
+      "description": {
+        "en": "Titled container for dashboard content.",
+        "es": "Contenedor con título para paneles."
+      },
+      "a11y": {
+        "en": "Section with accessible name.",
+        "es": "Sección con nombre accesible."
+      }
+    },
+    {
+      "name": "animated-counter",
+      "category": "data",
+      "files": [
+        "components/ui/animated-counter.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Animated counter",
+        "es": "Contador animado"
+      },
+      "description": {
+        "en": "Counts up when visible.",
+        "es": "Cuenta al hacerse visible."
+      },
+      "a11y": {
+        "en": "Final value exposed to screen readers; reduced motion shows it instantly.",
+        "es": "Valor final para lectores de pantalla; con movimiento reducido es instantáneo."
+      }
+    },
+    {
+      "name": "alert",
+      "category": "feedback",
+      "files": [
+        "components/ui/alert.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Alert",
+        "es": "Alerta"
+      },
+      "description": {
+        "en": "Info, success, warning and danger messages.",
+        "es": "Mensajes de información, éxito, advertencia y peligro."
+      },
+      "a11y": {
+        "en": "role=alert/status; icon plus text.",
+        "es": "role=alert/status; icono más texto."
+      }
+    },
+    {
+      "name": "toast",
+      "category": "feedback",
+      "files": [
+        "components/ui/toast.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Toast",
+        "es": "Notificación emergente"
+      },
+      "description": {
+        "en": "Transient messages via provider and hook.",
+        "es": "Mensajes temporales con proveedor y hook."
+      },
+      "a11y": {
+        "en": "Polite live region; dismiss button.",
+        "es": "Región viva educada; botón para cerrar."
+      }
+    },
+    {
+      "name": "skeleton",
+      "category": "feedback",
+      "files": [
+        "components/ui/skeleton.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Loading skeleton",
+        "es": "Esqueleto de carga"
+      },
+      "description": {
+        "en": "Shimmer placeholders.",
+        "es": "Marcadores de posición con brillo."
+      },
+      "a11y": {
+        "en": "Decorative (aria-hidden); container has role=status.",
+        "es": "Decorativo (aria-hidden); el contenedor tiene role=status."
+      }
+    },
+    {
+      "name": "empty-state",
+      "category": "feedback",
+      "files": [
+        "components/ui/state-panel.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Empty state",
+        "es": "Estado vacío"
+      },
+      "description": {
+        "en": "Guidance when there is no data.",
+        "es": "Guía cuando no hay datos."
+      },
+      "a11y": {
+        "en": "role=status.",
+        "es": "role=status."
+      }
+    },
+    {
+      "name": "error-state",
+      "category": "feedback",
+      "files": [
+        "components/ui/state-panel.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Error state",
+        "es": "Estado de error"
+      },
+      "description": {
+        "en": "Clear failure message with action.",
+        "es": "Mensaje de fallo con acción."
+      },
+      "a11y": {
+        "en": "role=alert.",
+        "es": "role=alert."
+      }
+    },
+    {
+      "name": "success-state",
+      "category": "feedback",
+      "files": [
+        "components/ui/state-panel.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Success state",
+        "es": "Estado de éxito"
+      },
+      "description": {
+        "en": "Confirmation panel.",
+        "es": "Panel de confirmación."
+      },
+      "a11y": {
+        "en": "role=status.",
+        "es": "role=status."
+      }
+    },
+    {
+      "name": "notification-list",
+      "category": "feedback",
+      "files": [
+        "components/ui/notification-list.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Notification list",
+        "es": "Lista de notificaciones"
+      },
+      "description": {
+        "en": "Unread/read notifications.",
+        "es": "Notificaciones leídas y no leídas."
+      },
+      "a11y": {
+        "en": "Unread conveyed with text, not only a dot.",
+        "es": "Lo no leído se indica con texto, no solo un punto."
+      }
+    },
+    {
+      "name": "link-card",
+      "category": "interactive",
+      "files": [
+        "components/ui/card.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Interactive card",
+        "es": "Tarjeta interactiva"
+      },
+      "description": {
+        "en": "Whole-card link with lift on hover.",
+        "es": "Tarjeta enlace con elevación al pasar el cursor."
+      },
+      "a11y": {
+        "en": "Single link, one focus stop.",
+        "es": "Un solo enlace, una sola parada de foco."
+      }
+    },
+    {
+      "name": "scroll-reveal",
+      "category": "interactive",
+      "files": [
+        "components/ui/scroll-reveal.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Scroll reveal",
+        "es": "Aparición al desplazar"
+      },
+      "description": {
+        "en": "Fade-up on enter.",
+        "es": "Aparece desde abajo al entrar."
+      },
+      "a11y": {
+        "en": "Content visible without JS or with reduced motion.",
+        "es": "Contenido visible sin JS o con movimiento reducido."
+      }
+    },
+    {
+      "name": "page-transition",
+      "category": "interactive",
+      "files": [
+        "components/ui/page-transition.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Page transition",
+        "es": "Transición de página"
+      },
+      "description": {
+        "en": "Short enter transition (Motion).",
+        "es": "Transición corta de entrada (Motion)."
+      },
+      "a11y": {
+        "en": "useReducedMotion disables it.",
+        "es": "useReducedMotion la desactiva."
+      }
+    },
+    {
+      "name": "image-gallery",
+      "category": "interactive",
+      "files": [
+        "components/ui/image-gallery.tsx"
+      ],
+      "requires": [
+        "dialog"
+      ],
+      "title": {
+        "en": "Image gallery",
+        "es": "Galería de imágenes"
+      },
+      "description": {
+        "en": "Grid with modal viewer.",
+        "es": "Cuadrícula con visor modal."
+      },
+      "a11y": {
+        "en": "Images need alt; each thumbnail is a button.",
+        "es": "Las imágenes requieren alt; cada miniatura es un botón."
+      }
+    },
+    {
+      "name": "animated-menu",
+      "category": "interactive",
+      "files": [
+        "components/ui/animated-menu.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Animated menu",
+        "es": "Menú animado"
+      },
+      "description": {
+        "en": "Disclosure menu with scale-in.",
+        "es": "Menú desplegable con entrada escalada."
+      },
+      "a11y": {
+        "en": "aria-expanded; Escape closes and restores focus.",
+        "es": "aria-expanded; Escape cierra y devuelve el foco."
+      }
+    },
+    {
+      "name": "hero",
+      "category": "sections",
+      "files": [
+        "components/ui/hero.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Hero section",
+        "es": "Sección principal"
+      },
+      "description": {
+        "en": "Editorial hero.",
+        "es": "Portada editorial."
+      },
+      "a11y": {
+        "en": "Single h1.",
+        "es": "Un único h1."
+      }
+    },
+    {
+      "name": "feature-grid",
+      "category": "sections",
+      "files": [
+        "components/ui/feature-grid.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Feature section",
+        "es": "Sección de características"
+      },
+      "description": {
+        "en": "Numbered features.",
+        "es": "Características numeradas."
+      },
+      "a11y": {
+        "en": "Ordered list with h3s.",
+        "es": "Lista ordenada con h3."
+      }
+    },
+    {
+      "name": "services-section",
+      "category": "sections",
+      "files": [
+        "components/ui/services-section.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Services section",
+        "es": "Sección de servicios"
+      },
+      "description": {
+        "en": "Service list.",
+        "es": "Lista de servicios."
+      },
+      "a11y": {
+        "en": "Semantic list.",
+        "es": "Lista semántica."
+      }
+    },
+    {
+      "name": "team-directory",
+      "category": "sections",
+      "files": [
+        "components/ui/team-directory.tsx"
+      ],
+      "requires": [
+        "search-field"
+      ],
+      "title": {
+        "en": "Team directory",
+        "es": "Directorio de equipo"
+      },
+      "description": {
+        "en": "Searchable people list.",
+        "es": "Lista de personas con búsqueda."
+      },
+      "a11y": {
+        "en": "Live region reports result count.",
+        "es": "Región viva con el número de resultados."
+      }
+    },
+    {
+      "name": "testimonials",
+      "category": "sections",
+      "files": [
+        "components/ui/testimonials.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Testimonials",
+        "es": "Testimonios"
+      },
+      "description": {
+        "en": "Quotes, labelled as fictional.",
+        "es": "Citas, identificadas como ficticias."
+      },
+      "a11y": {
+        "en": "figure/blockquote/figcaption.",
+        "es": "figure/blockquote/figcaption."
+      }
+    },
+    {
+      "name": "faq",
+      "category": "sections",
+      "files": [
+        "components/ui/faq.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "FAQ",
+        "es": "Preguntas frecuentes"
+      },
+      "description": {
+        "en": "Accordion on <details>.",
+        "es": "Acordeón con <details>."
+      },
+      "a11y": {
+        "en": "Native disclosure.",
+        "es": "Divulgación nativa."
+      }
+    },
+    {
+      "name": "contact-form",
+      "category": "sections",
+      "files": [
+        "components/ui/contact-form.tsx"
+      ],
+      "requires": [
+        "button",
+        "form-field",
+        "input"
+      ],
+      "title": {
+        "en": "Contact form",
+        "es": "Formulario de contacto"
+      },
+      "description": {
+        "en": "Validated contact form (demo).",
+        "es": "Formulario con validación (demo)."
+      },
+      "a11y": {
+        "en": "Errors linked to fields, focus to first error.",
+        "es": "Errores enlazados a campos, foco al primer error."
+      }
+    },
+    {
+      "name": "site-footer",
+      "category": "sections",
+      "files": [
+        "components/ui/site-footer.tsx"
+      ],
+      "requires": [],
+      "title": {
+        "en": "Footer",
+        "es": "Pie de página"
+      },
+      "description": {
+        "en": "Footer with link columns.",
+        "es": "Pie con columnas de enlaces."
+      },
+      "a11y": {
+        "en": "Each column is a labelled nav.",
+        "es": "Cada columna es una nav etiquetada."
+      }
+    },
+    {
+      "name": "volunteer-signup",
+      "category": "sections",
+      "files": [
+        "components/ui/volunteer-signup.tsx"
+      ],
+      "requires": [
+        "button",
+        "multi-select",
+        "select"
+      ],
+      "title": {
+        "en": "Volunteer section",
+        "es": "Sección de voluntariado"
+      },
+      "description": {
+        "en": "Interest picker (demo).",
+        "es": "Selector de intereses (demo)."
+      },
+      "a11y": {
+        "en": "Live status message.",
+        "es": "Mensaje de estado en región viva."
+      }
+    },
+    {
+      "name": "donation-demo",
+      "category": "sections",
+      "files": [
+        "components/ui/donation-demo.tsx"
+      ],
+      "requires": [
+        "button"
+      ],
+      "title": {
+        "en": "Donation interface (demo)",
+        "es": "Interfaz de donación (demo)"
+      },
+      "description": {
+        "en": "Amount picker. No payment is processed.",
+        "es": "Selector de monto. No procesa pagos."
+      },
+      "a11y": {
+        "en": "Radios in a fieldset; demo notice visible.",
+        "es": "Radios en fieldset; aviso de demostración visible."
+      }
+    }
+  ]
+}

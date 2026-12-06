@@ -1,0 +1,21 @@
+import AxeBuilder from "@axe-core/playwright";
+import { expect, type Page } from "@playwright/test";
+
+export const langs = ["en", "es"] as const;
+export const paths = [
+  "", "components/", "design-system/", "templates/",
+  "templates/humanitarian-site/", "templates/admin-dashboard/", "templates/inventory/", "templates/volunteers/",
+  "docs/getting-started/", "docs/accessibility/", "docs/contributing/", "docs/changelog/", "docs/roadmap/",
+];
+export async function go(page: Page, path: string) {
+  await page.goto(path);
+  await page.waitForLoadState("networkidle");
+}
+export async function setTheme(page: Page, theme: "light" | "dark") {
+  await page.addInitScript((t) => { try { localStorage.setItem("oh-theme", t); } catch {} }, theme);
+}
+export async function expectNoAxeViolations(page: Page) {
+  const r = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
+  const msg = r.violations.map((v) => `${v.id} [${v.impact}] ${v.nodes.slice(0, 3).map((n) => n.target.join(" ")).join(" | ")}`).join("\n");
+  expect(r.violations, msg).toEqual([]);
+}

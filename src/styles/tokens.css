@@ -1,0 +1,50 @@
+/* OpenHumanity design tokens. Light theme is the default; dark via [data-theme="dark"]. */
+:root {
+  --oh-bg: #f6f4ee;
+  --oh-surface: #ffffff;
+  --oh-surface-2: #eeebe2;
+  --oh-ink: #12202b;
+  --oh-muted: #4d5b66;
+  --oh-line: #cfcabd;
+  --oh-primary: #0b5d4b;
+  --oh-primary-ink: #ffffff;
+  --oh-accent: #e8b02e;
+  --oh-accent-ink: #2a1f00;
+  --oh-danger: #b3261e;
+  --oh-danger-ink: #ffffff;
+  --oh-success: #1e6b3a;
+  --oh-info: #1f5a99;
+  --oh-radius-sm: 4px;
+  --oh-radius: 8px;
+  --oh-radius-lg: 14px;
+  --oh-shadow-1: 0 1px 2px rgb(18 32 43 / 0.08);
+  --oh-shadow-2: 0 8px 24px -8px rgb(18 32 43 / 0.2);
+  --oh-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --oh-ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --oh-dur-fast: 120ms;
+  --oh-dur: 200ms;
+  --oh-dur-slow: 320ms;
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --oh-bg: #0e1519;
+  --oh-surface: #151f25;
+  --oh-surface-2: #1c2a32;
+  --oh-ink: #eef2f0;
+  --oh-muted: #a9b6bd;
+  --oh-line: #2f4049;
+  --oh-primary: #4cc2a3;
+  --oh-primary-ink: #06201a;
+  --oh-accent: #f0c04f;
+  --oh-accent-ink: #231a00;
+  --oh-danger: #ff8a80;
+  --oh-danger-ink: #1a0b0a;
+  --oh-success: #7bd99a;
+  --oh-info: #8fc1f5;
+  --oh-shadow-1: 0 1px 2px rgb(0 0 0 / 0.4);
+  --oh-shadow-2: 0 8px 24px -8px rgb(0 0 0 / 0.6);
+  color-scheme: dark;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --oh-dur-fast: 0ms; --oh-dur: 0ms; --oh-dur-slow: 0ms; }
+}

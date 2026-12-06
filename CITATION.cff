@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use OpenHumanity UI, please cite it as below."
+title: "OpenHumanity UI"
+type: software
+license: MIT
+version: 0.1.0
+date-released: 2026-12-06
+abstract: "Accessible, bilingual (EN/ES) open-source components, design system and templates for nonprofits, schools and humanitarian teams."
+authors:
+  - name: "OpenHumanity UI contributors"

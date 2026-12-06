@@ -1,0 +1,10 @@
+{
+  "name": "openhumanity",
+  "version": "0.1.0",
+  "description": "Installer for OpenHumanity UI components (source-first, no runtime dependencies).",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "openhumanity": "bin/openhumanity.mjs" },
+  "engines": { "node": ">=20" },
+  "private": true
+}
