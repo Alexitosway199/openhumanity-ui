@@ -43,7 +43,7 @@ node packages/cli/bin/openhumanity.mjs doctor --cwd ../my-app
 
 - GitHub Actions CI (Linux, commit e4ed0c0): typecheck, lint, unit, CLI, build and Playwright on Chromium, Firefox and WebKit: 253 passed, 2 skipped (WebKit Tab-order tests, by design); secret scan and `pnpm audit` passed.
 - Local run on Windows: Chromium 85/85; Firefox could not launch locally (`spawn UNKNOWN`) but passed in CI.
-- Lighthouse (home, local): Accessibility 100, Best Practices 100, SEO 90, on desktop and mobile; performance not measured. Details in [TESTING.md](TESTING.md).
+- Lighthouse (home, local): Accessibility 100, Best Practices 100, SEO 100, on desktop and mobile; performance not measured. Details in [TESTING.md](TESTING.md).
 
 ## Screenshots
 

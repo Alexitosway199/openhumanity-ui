@@ -43,7 +43,7 @@ node packages/cli/bin/openhumanity.mjs doctor --cwd ../mi-app
 
 - CI de GitHub Actions (Linux, commit e4ed0c0): tipos, lint, unitarias, CLI, build y Playwright en Chromium, Firefox y WebKit: 253 aprobadas, 2 omitidas (orden de Tab en WebKit, por diseño); escaneo de secretos y `pnpm audit` aprobados.
 - Ejecución local en Windows: Chromium 85/85; Firefox no arrancó localmente (`spawn UNKNOWN`) pero pasó en CI.
-- Lighthouse (inicio, local): Accesibilidad 100, Buenas prácticas 100, SEO 90, en escritorio y móvil; rendimiento no medido. Detalles en [TESTING.md](TESTING.md).
+- Lighthouse (inicio, local): Accesibilidad 100, Buenas prácticas 100, SEO 100, en escritorio y móvil; rendimiento no medido. Detalles en [TESTING.md](TESTING.md).
 
 ## Documentación
 
